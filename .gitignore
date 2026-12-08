@@ -1,0 +1,15 @@
+# Java / Maven / IntelliJ
+target/
+.idea/
+*.iml
+*.log
+
+# React / Node / Vite / VS Code
+node_modules/
+dist/
+.env
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
